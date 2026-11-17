@@ -1,0 +1,682 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-17T15:22:59.857Z",
+  "title": "Design System: Lupa Clipping",
+  "extensions": {
+    "colorMeta": {
+      "carmine": {
+        "role": "primary",
+        "displayName": "Mention Carmine",
+        "canonical": "oklch(49.2% 0.187 22.3)",
+        "tonalRamp": [
+          "#270000",
+          "#500006",
+          "#7E091A",
+          "#AE2430",
+          "#D64C50",
+          "#F37C7A",
+          "#FFAAA6",
+          "#FFD7D3"
+        ]
+      },
+      "carmine-hover": {
+        "role": "primary",
+        "displayName": "Pressed Carmine",
+        "canonical": "oklch(52.4% 0.198 21.9)",
+        "tonalRamp": [
+          "#280000",
+          "#520004",
+          "#810018",
+          "#B21A2D",
+          "#DA474E",
+          "#F77978",
+          "#FFA7A4",
+          "#FFD5D1"
+        ]
+      },
+      "carmine-deep": {
+        "role": "primary",
+        "displayName": "Deep Carmine",
+        "canonical": "oklch(41.6% 0.157 21.6)",
+        "tonalRamp": [
+          "#230000",
+          "#4B040D",
+          "#761C23",
+          "#A4353A",
+          "#CB595A",
+          "#E88483",
+          "#FFAFAC",
+          "#FFDBD8"
+        ]
+      },
+      "graphite": {
+        "role": "neutral",
+        "displayName": "Graphite Steel",
+        "canonical": "oklch(22.7% 0.006 271.1)",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#242527",
+          "#414245",
+          "#606164",
+          "#818286",
+          "#A4A5A8",
+          "#C8C9CC",
+          "#EEEEF0"
+        ]
+      },
+      "graphite-2": {
+        "role": "neutral",
+        "displayName": "Raised Steel",
+        "canonical": "oklch(29.3% 0.008 264.4)",
+        "tonalRamp": [
+          "#0A0B0D",
+          "#242528",
+          "#404245",
+          "#5F6165",
+          "#808287",
+          "#A3A5A9",
+          "#C7C9CC",
+          "#EDEEF1"
+        ]
+      },
+      "graphite-3": {
+        "role": "neutral",
+        "displayName": "Drawer Edge",
+        "canonical": "oklch(35.9% 0.010 260.7)",
+        "tonalRamp": [
+          "#0A0B0D",
+          "#232528",
+          "#404246",
+          "#5E6166",
+          "#7F8288",
+          "#A2A5AA",
+          "#C7C9CD",
+          "#EDEEF2"
+        ]
+      },
+      "void": {
+        "role": "neutral",
+        "displayName": "Void",
+        "canonical": "oklch(15.4% 0.003 248.0)",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#242526",
+          "#414243",
+          "#606163",
+          "#818284",
+          "#A4A5A6",
+          "#C8C9CA",
+          "#EEEEEF"
+        ]
+      },
+      "footer-black": {
+        "role": "neutral",
+        "displayName": "Footer Black",
+        "canonical": "oklch(16.8% 0.004 264.4)",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#242526",
+          "#414244",
+          "#606164",
+          "#818285",
+          "#A4A5A7",
+          "#C8C9CB",
+          "#EEEEF0"
+        ]
+      },
+      "mute": {
+        "role": "neutral",
+        "displayName": "Steel Mute",
+        "canonical": "oklch(74.4% 0.009 264.5)",
+        "tonalRamp": [
+          "#0A0B0D",
+          "#242528",
+          "#404246",
+          "#5F6166",
+          "#808288",
+          "#A3A5AA",
+          "#C7C9CD",
+          "#EDEEF2"
+        ]
+      },
+      "card-paper": {
+        "role": "neutral",
+        "displayName": "Index-Card Paper",
+        "canonical": "oklch(95.9% 0.005 117.9)",
+        "tonalRamp": [
+          "#0B0B0A",
+          "#252523",
+          "#424240",
+          "#61625E",
+          "#82837F",
+          "#A5A5A2",
+          "#C9C9C7",
+          "#EEEFED"
+        ]
+      },
+      "card-paper-2": {
+        "role": "neutral",
+        "displayName": "Second Sheet",
+        "canonical": "oklch(92.0% 0.004 121.6)",
+        "tonalRamp": [
+          "#0B0B0A",
+          "#252524",
+          "#424240",
+          "#61615F",
+          "#828380",
+          "#A4A5A3",
+          "#C9C9C7",
+          "#EEEFED"
+        ]
+      },
+      "tab-rest": {
+        "role": "neutral",
+        "displayName": "Tab Rest",
+        "canonical": "oklch(85.8% 0.007 124.5)",
+        "tonalRamp": [
+          "#0B0B0A",
+          "#242523",
+          "#41423F",
+          "#60625E",
+          "#81837F",
+          "#A4A6A2",
+          "#C8CAC6",
+          "#EEEFEC"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "oklch(89.2% 0.007 124.5)",
+        "tonalRamp": [
+          "#0B0B0A",
+          "#242523",
+          "#41423F",
+          "#60625E",
+          "#81837F",
+          "#A4A6A2",
+          "#C8CAC6",
+          "#EEEFEC"
+        ]
+      },
+      "paper-line": {
+        "role": "neutral",
+        "displayName": "Paper Line",
+        "canonical": "oklch(83.9% 0.007 124.5)",
+        "tonalRamp": [
+          "#0B0B0A",
+          "#242523",
+          "#41423F",
+          "#60625E",
+          "#81837F",
+          "#A4A6A2",
+          "#C8CAC6",
+          "#EEEFEC"
+        ]
+      },
+      "ruled-blue": {
+        "role": "neutral",
+        "displayName": "Ruled Blue",
+        "canonical": "oklch(83.7% 0.035 249.6)",
+        "tonalRamp": [
+          "#060C12",
+          "#1D2630",
+          "#374350",
+          "#536373",
+          "#748495",
+          "#99A7B6",
+          "#BFCBD7",
+          "#E6F0FA"
+        ]
+      },
+      "ink-2": {
+        "role": "neutral",
+        "displayName": "Body Ink",
+        "canonical": "oklch(30.9% 0.008 264.5)",
+        "tonalRamp": [
+          "#0A0B0D",
+          "#242527",
+          "#404245",
+          "#5F6165",
+          "#808287",
+          "#A3A5A9",
+          "#C7C9CC",
+          "#EDEEF1"
+        ]
+      },
+      "ink-3": {
+        "role": "neutral",
+        "displayName": "Note Ink",
+        "canonical": "oklch(46.0% 0.010 264.5)",
+        "tonalRamp": [
+          "#0A0B0D",
+          "#232528",
+          "#404246",
+          "#5E6167",
+          "#7F8288",
+          "#A2A5AA",
+          "#C7C9CE",
+          "#EDEEF2"
+        ]
+      },
+      "graphite-label": {
+        "role": "neutral",
+        "displayName": "Graphite Label",
+        "canonical": "oklch(40.1% 0.009 260.7)",
+        "tonalRamp": [
+          "#0A0B0D",
+          "#232528",
+          "#404246",
+          "#5E6166",
+          "#7F8288",
+          "#A2A5AA",
+          "#C7C9CD",
+          "#EDEEF2"
+        ]
+      },
+      "field-stroke": {
+        "role": "neutral",
+        "displayName": "Field Stroke",
+        "canonical": "oklch(64.6% 0.008 260.7)",
+        "tonalRamp": [
+          "#0A0B0D",
+          "#242528",
+          "#404245",
+          "#5F6166",
+          "#808287",
+          "#A3A5A9",
+          "#C7C9CD",
+          "#EDEEF1"
+        ]
+      },
+      "manila": {
+        "role": "tertiary",
+        "displayName": "Manila",
+        "canonical": "oklch(73.9% 0.087 78.0)",
+        "tonalRamp": [
+          "#150800",
+          "#342100",
+          "#563D11",
+          "#7A5B26",
+          "#9D7C48",
+          "#BDA074",
+          "#DDC5A1",
+          "#FFECCF"
+        ]
+      },
+      "manila-light": {
+        "role": "tertiary",
+        "displayName": "Folder Face",
+        "canonical": "oklch(79.0% 0.083 79.6)",
+        "tonalRamp": [
+          "#140800",
+          "#322202",
+          "#543E14",
+          "#785C2A",
+          "#9B7D4B",
+          "#BBA177",
+          "#DCC6A3",
+          "#FDECD1"
+        ]
+      },
+      "manila-deep": {
+        "role": "tertiary",
+        "displayName": "Folder Edge",
+        "canonical": "oklch(63.9% 0.087 77.7)",
+        "tonalRamp": [
+          "#150800",
+          "#342100",
+          "#563D11",
+          "#7A5B26",
+          "#9D7C48",
+          "#BDA075",
+          "#DDC5A1",
+          "#FFECCF"
+        ]
+      },
+      "folder-ink": {
+        "role": "tertiary",
+        "displayName": "Folder Ink",
+        "canonical": "oklch(30.9% 0.039 81.6)",
+        "tonalRamp": [
+          "#0F0A03",
+          "#2B2417",
+          "#4A412F",
+          "#6C5F4A",
+          "#8D816A",
+          "#AFA490",
+          "#D1C8B7",
+          "#F5EEE0"
+        ]
+      },
+      "folder-body": {
+        "role": "tertiary",
+        "displayName": "Folder Body",
+        "canonical": "oklch(27.1% 0.018 82.2)",
+        "tonalRamp": [
+          "#0D0B07",
+          "#28251F",
+          "#46413A",
+          "#666157",
+          "#878278",
+          "#A9A49C",
+          "#CDC9C1",
+          "#F1EEE8"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Footer \"lupa\" wordmark only."
+      },
+      "headline-hero": {
+        "displayName": "Headline Hero",
+        "purpose": "H1 on the hero ficha; height-aware clamp."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headings, max 22ch, balanced."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Caption cards, process slides, media tab card."
+      },
+      "title-sm": {
+        "displayName": "Title Small",
+        "purpose": "Record heading and the ficha form header."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Volume readout and outlet plates, tabular numerals."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "\"lupa\" in the nav brand."
+      },
+      "body-lead": {
+        "displayName": "Body Lead",
+        "purpose": "Hero lead, section subs, caption copy."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default copy; long-form 18px/30-31px on paper."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Buttons and filing tabs."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Condensed uppercase typed tabs on objects: tags, footers, table heads, stamps, ledger."
+      },
+      "label-wide": {
+        "displayName": "Label Wide",
+        "purpose": "\"Clipping\" sub-wordmark only."
+      }
+    },
+    "shadows": [
+      {
+        "name": "steel-bevel",
+        "value": "inset 0 1px 0 rgba(255,255,255,.12), inset 0 -1px 0 rgba(0,0,0,.6)",
+        "purpose": "Top-lit steel: drawer faces, plates."
+      },
+      {
+        "name": "drawer-open",
+        "value": "inset 0 1px 0 rgba(255,255,255,.14), 0 26px 36px rgba(0,0,0,.65)",
+        "purpose": "A drawer pulled out."
+      },
+      {
+        "name": "nav",
+        "value": "0 1px 0 rgba(255,255,255,.06) inset, 0 8px 24px rgba(0,0,0,.35)",
+        "purpose": "Sticky steel nav."
+      },
+      {
+        "name": "ficha-lift",
+        "value": "0 2px 0 #C9CBC6, 0 30px 60px -12px rgba(0,0,0,.7)",
+        "purpose": "Hero index card: thickness edge plus long lift."
+      },
+      {
+        "name": "caption-lift",
+        "value": "0 30px 60px -14px rgba(0,0,0,.75)",
+        "purpose": "Hero drawer caption cards."
+      },
+      {
+        "name": "form-lift",
+        "value": "0 40px 70px -20px rgba(0,0,0,.75)",
+        "purpose": "Ficha form on steel."
+      },
+      {
+        "name": "folder-lift",
+        "value": "0 2px 0 #A9854C, 0 40px 60px -30px rgba(60,40,10,.55)",
+        "purpose": "Manila folder, warm shadow."
+      },
+      {
+        "name": "primary-press",
+        "value": "0 2px 0 rgba(0,0,0,.35), 0 10px 24px -8px rgba(0,0,0,.5)",
+        "purpose": "Carmine button at rest."
+      },
+      {
+        "name": "primary-press-hover",
+        "value": "0 4px 0 rgba(0,0,0,.35), 0 16px 30px -10px rgba(0,0,0,.6)",
+        "purpose": "Carmine button lifted."
+      },
+      {
+        "name": "lens-ring",
+        "value": "0 0 0 10px #2B2D31, 0 0 0 11px #5A5E64, inset 0 2px 0 rgba(255,255,255,.18), 0 30px 50px rgba(0,0,0,.6), inset 0 18px 40px rgba(0,0,0,.25)",
+        "purpose": "Magnifier rim over the drawer wall."
+      },
+      {
+        "name": "stamp-ring",
+        "value": "inset 0 0 0 2px rgba(241,242,238,.9), inset 0 0 0 4px #B3162B",
+        "purpose": "Double-ruled rubber stamp (with a carmine border and multiply blend)."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "Paper and metal: rises, slides, drawers, tabs, piles (0.25-1.2s)."
+      },
+      {
+        "name": "hit",
+        "value": "cubic-bezier(.2,1.6,.4,1)",
+        "purpose": "Stamps hitting paper with overshoot (0.45-0.55s)."
+      },
+      {
+        "name": "lens-sweep",
+        "value": "26s cubic-bezier(.45,0,.55,1) infinite",
+        "purpose": "Lens drifting a five-point path over the drawer wall."
+      },
+      {
+        "name": "card-rise",
+        "value": "1.2s cubic-bezier(.16,1,.3,1)",
+        "purpose": "Ficha entering from 40px below at -1.2deg."
+      },
+      {
+        "name": "state-color",
+        "value": ".2s",
+        "purpose": "Color and background changes on hover."
+      },
+      {
+        "name": "marquee",
+        "value": "48s / 60s linear infinite",
+        "purpose": "Outlet rail rows, opposite directions, pause on hover."
+      },
+      {
+        "name": "step-autoplay",
+        "value": "6s linear",
+        "purpose": "Process step progress bar and autoplay interval."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "nav-collapse",
+        "value": "1080px"
+      },
+      {
+        "name": "single-column",
+        "value": "980px"
+      },
+      {
+        "name": "mobile",
+        "value": "640px"
+      },
+      {
+        "name": "tiny",
+        "value": "380px"
+      },
+      {
+        "name": "tall-static-hero",
+        "value": "min-height: 2400px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Carmine key for the single conversion path (Pedir proposta / Enviar ficha).",
+      "html": "<button class=\"ds-btn-ink\">Pedir proposta <svg width=\"18\" height=\"18\" viewBox=\"0 0 24 24\"><path d=\"M5 12h14M13 6l6 6-6 6\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></svg></button>",
+      "css": ".ds-btn-ink{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 22px;border:0;border-radius:2px;background:#B3162B;color:#fff;font-family:Archivo,system-ui,sans-serif;font-weight:600;font-size:15px;cursor:pointer;box-shadow:0 2px 0 rgba(0,0,0,.35),0 10px 24px -8px rgba(0,0,0,.5);transition:transform .25s cubic-bezier(.16,1,.3,1),box-shadow .25s,background-color .2s} .ds-btn-ink svg{transition:transform .35s cubic-bezier(.16,1,.3,1)} .ds-btn-ink:hover{transform:translateY(-2px);background:#C21A31;box-shadow:0 4px 0 rgba(0,0,0,.35),0 16px 30px -10px rgba(0,0,0,.6)} .ds-btn-ink:hover svg{transform:translateX(3px)} .ds-btn-ink:active{transform:none;box-shadow:0 1px 0 rgba(0,0,0,.35)} .ds-btn-ink:focus-visible{outline:2px solid #1B1C1F;outline-offset:3px}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Graphite outline on paper; fills graphite on hover.",
+      "html": "<div class=\"ds-paper\"><button class=\"ds-btn-line\">Como trabalhamos</button></div>",
+      "css": ".ds-paper{background:#F1F2EE;padding:24px} .ds-btn-line{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:0;border-radius:2px;background:transparent;color:#1B1C1F;box-shadow:inset 0 0 0 1.5px #1B1C1F;font-family:Archivo,system-ui,sans-serif;font-weight:600;font-size:15px;cursor:pointer;transition:background-color .2s,color .2s} .ds-btn-line:hover{background:#1B1C1F;color:#fff} .ds-btn-line:focus-visible{outline:2px solid #B3162B;outline-offset:3px}"
+    },
+    {
+      "name": "Index Card (Ficha) + Stamp",
+      "kind": "card",
+      "refersTo": "index-card",
+      "description": "Ruled paper card with carmine head rule, punched hole, thickness edge and an \"Arquivado\" stamp.",
+      "html": "<div class=\"ds-bg\"><article class=\"ds-icard\"><div class=\"ds-stamp\"><b>Arquivado</b>Revisado · Nacional</div><h1 class=\"ds-h1\">Tudo sobre a sua marca, <em>recortado</em> e entregue.</h1><p class=\"ds-lead\">Cada menção é capturada, destacada, revisada por uma pessoa e arquivada.</p><div class=\"ds-foot\"><span>Ficha nº 155.240</span><span>Arquivo desde 1996</span></div></article></div>",
+      "css": ".ds-bg{background:#0B0C0D;padding:40px 32px} .ds-icard{position:relative;max-width:520px;background:#F1F2EE;color:#1B1C1F;padding:36px 44px 50px;border-radius:3px;box-shadow:0 2px 0 #C9CBC6,0 30px 60px -12px rgba(0,0,0,.7);background-image:linear-gradient(#F1F2EE,#F1F2EE),repeating-linear-gradient(180deg,transparent 0 31px,#B9CCE0 31px 32px);background-size:100% 80px,100% 100%;background-repeat:no-repeat,repeat;background-position:0 0,0 72px} .ds-icard::before{content:\"\";position:absolute;left:0;right:0;top:70px;height:2px;background:#B3162B} .ds-icard::after{content:\"\";position:absolute;left:50%;bottom:18px;width:22px;height:22px;margin-left:-11px;border-radius:50%;background:#0E0F11;box-shadow:inset 0 2px 3px rgba(0,0,0,.6)} .ds-h1{margin:50px 0 0;font-family:'Bodoni Moda',Georgia,serif;font-weight:500;font-size:40px;line-height:1.02;letter-spacing:-.02em} .ds-h1 em{font-style:normal;color:#B3162B} .ds-lead{margin:18px 0 0;font-family:Archivo,system-ui,sans-serif;font-size:17px;line-height:28px;color:#2E3034} .ds-foot{display:flex;justify-content:space-between;margin-top:34px;font-family:Archivo,system-ui,sans-serif;font-stretch:75%;font-weight:600;text-transform:uppercase;letter-spacing:.09em;font-size:12px;color:#55585E} .ds-stamp{position:absolute;right:-20px;top:-22px;transform:rotate(7deg);border:2.5px solid #B3162B;color:#B3162B;padding:10px 14px 9px;font-family:Archivo,system-ui,sans-serif;font-stretch:75%;font-weight:600;text-transform:uppercase;letter-spacing:.09em;font-size:12px;line-height:1.35;text-align:center;background:rgba(241,242,238,.92);mix-blend-mode:multiply;box-shadow:inset 0 0 0 2px rgba(241,242,238,.9),inset 0 0 0 4px #B3162B;transition:transform .45s cubic-bezier(.2,1.6,.4,1)} .ds-stamp:hover{transform:rotate(4deg) scale(1.05)} .ds-stamp b{display:block;font-size:20px;letter-spacing:.06em}"
+    },
+    {
+      "name": "Drawer Face",
+      "kind": "custom",
+      "refersTo": "drawer-plate",
+      "description": "Lit steel drawer with label holder, paper tag and half-round pull; slides out on hover. Under the lens the tag turns carmine.",
+      "html": "<div class=\"ds-wall\"><div class=\"ds-drawer\"><div class=\"ds-face\"><span class=\"ds-holder\"><span class=\"ds-tag\">Vogue Brasil</span></span><span class=\"ds-pull\"></span></div></div><div class=\"ds-drawer ds-lens\"><div class=\"ds-face\"><span class=\"ds-holder\"><span class=\"ds-tag\">Sua marca</span></span><span class=\"ds-pull\"></span></div></div></div>",
+      "css": ".ds-wall{display:grid;grid-template-columns:repeat(2,200px);gap:10px;padding:24px 24px 48px;background:#0B0C0D} .ds-drawer{position:relative;height:150px;background:#08090A;border-radius:3px} .ds-face{position:absolute;inset:0;border-radius:3px;background:linear-gradient(180deg,#3B3E43 0%,#2C2E33 46%,#25272B 100%);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),inset 0 -1px 0 rgba(0,0,0,.6);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;transition:transform .9s cubic-bezier(.16,1,.3,1),box-shadow .9s cubic-bezier(.16,1,.3,1)} .ds-drawer:hover .ds-face{transform:translateY(24px) scale(1.035);box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 26px 36px rgba(0,0,0,.65)} .ds-holder{padding:5px;background:linear-gradient(#9DA1A6,#5D6166);border-radius:2px;box-shadow:0 1px 2px rgba(0,0,0,.6)} .ds-tag{display:block;min-width:120px;padding:7px 12px;background:#F1F2EE;color:#1B1C1F;font-family:Archivo,system-ui,sans-serif;font-stretch:75%;font-weight:600;text-transform:uppercase;letter-spacing:.09em;font-size:13px;text-align:center} .ds-lens .ds-tag{background:#B3162B;color:#fff} .ds-lens .ds-face{background:linear-gradient(180deg,#4A4E54 0%,#36393E 50%,#2E3035 100%)} .ds-pull{width:58px;height:14px;border-radius:0 0 30px 30px;background:linear-gradient(#A8ACB1,#5A5E63);box-shadow:0 3px 4px rgba(0,0,0,.55)}"
+    },
+    {
+      "name": "Manila Folder",
+      "kind": "card",
+      "refersTo": "manila-folder",
+      "description": "Folder with a top-left tab on a manila plane; holds ruled dividers.",
+      "html": "<div class=\"ds-manila\"><div class=\"ds-folder\"><div class=\"ds-ftab\">Pasta · Lupa Clipping</div><dl><div class=\"ds-div\"><dt>Precisão</dt><dd>Cada recorte é revisado por uma pessoa.</dd></div><div class=\"ds-div\"><dt>Discrição</dt><dd>Ninguém vê o que é seu.</dd></div></dl></div></div>",
+      "css": ".ds-manila{background:#C9A46A;padding:72px 32px 40px} .ds-folder{position:relative;background:#D7B57D;border-radius:0 6px 6px 6px;padding:40px 40px 44px;box-shadow:0 2px 0 #A9854C,0 40px 60px -30px rgba(60,40,10,.55)} .ds-ftab{position:absolute;left:0;top:-44px;height:44px;padding:0 28px;display:flex;align-items:center;background:#D7B57D;border-radius:6px 6px 0 0;font-family:Archivo,system-ui,sans-serif;font-stretch:75%;font-weight:600;text-transform:uppercase;letter-spacing:.09em;font-size:13px;color:#3A2E18} .ds-folder dl{margin:0} .ds-div{display:grid;grid-template-columns:130px 1fr;gap:24px;padding:18px 0;border-top:1px solid rgba(58,46,24,.35)} .ds-div:last-child{border-bottom:1px solid rgba(58,46,24,.35)} .ds-div dt{font-family:Archivo,system-ui,sans-serif;font-stretch:75%;font-weight:600;text-transform:uppercase;letter-spacing:.09em;font-size:13px;color:#3A2E18} .ds-div dd{margin:0;font-family:Archivo,system-ui,sans-serif;font-size:16px;line-height:26px;color:#2B261D}"
+    },
+    {
+      "name": "Filing Tabs",
+      "kind": "nav",
+      "refersTo": "filing-tab",
+      "description": "Cabinet tabs; the active one turns paper, lifts 6px and takes a carmine baseline.",
+      "html": "<div class=\"ds-media\"><div class=\"ds-tabs\"><button class=\"ds-tab ds-on\">Online</button><button class=\"ds-tab\">Revista</button><button class=\"ds-tab\">TV</button></div><div class=\"ds-tabcard\">Sites e portais</div></div>",
+      "css": ".ds-media{background:#E4E5E2;padding:32px} .ds-tabs{display:flex;gap:6px;align-items:flex-end} .ds-tab{min-height:56px;padding:0 24px;border:0;border-radius:6px 6px 0 0;background:#CFD1CC;color:#3A3D42;font-family:Archivo,system-ui,sans-serif;font-size:15px;font-weight:600;cursor:pointer;transition:background-color .2s,transform .3s cubic-bezier(.16,1,.3,1)} .ds-tab:hover{background:#D9DBD6} .ds-tab:focus-visible{outline:2px solid #B3162B;outline-offset:3px} .ds-tab.ds-on{background:#F1F2EE;color:#1B1C1F;transform:translateY(-6px);box-shadow:0 -1px 0 #B3162B inset} .ds-tabcard{background:#F1F2EE;border-radius:0 3px 3px 3px;padding:32px 40px;font-family:'Bodoni Moda',Georgia,serif;font-weight:500;font-size:32px;color:#1B1C1F;box-shadow:0 30px 50px -30px rgba(0,0,0,.35)}"
+    },
+    {
+      "name": "Ficha Form Field",
+      "kind": "input",
+      "refersTo": "ficha-field",
+      "description": "Underline-only field on paper (focus turns the underline carmine) and the \"Enviar por\" option pills.",
+      "html": "<div class=\"ds-form\"><label class=\"ds-f\"><span>E-mail</span><input placeholder=\"voce@empresa.com.br\"></label><div class=\"ds-via\"><label><input type=\"radio\" name=\"v\" checked><span>WhatsApp</span></label><label><input type=\"radio\" name=\"v\"><span>E-mail</span></label></div></div>",
+      "css": ".ds-form{background:#F1F2EE;padding:32px 36px;border-radius:3px;box-shadow:0 40px 70px -20px rgba(0,0,0,.75)} .ds-f{display:flex;flex-direction:column;gap:6px} .ds-f span{font-family:Archivo,system-ui,sans-serif;font-stretch:75%;font-weight:600;text-transform:uppercase;letter-spacing:.09em;font-size:12px;color:#45484D} .ds-f input{font-family:Archivo,system-ui,sans-serif;font-size:16px;color:#1B1C1F;background:transparent;border:0;border-bottom:1.5px solid #8B8E93;border-radius:0;padding:8px 0 9px;min-height:44px;caret-color:#B3162B;transition:border-color .2s,box-shadow .2s} .ds-f input::placeholder{color:#6A6D72} .ds-f input:focus{outline:none;border-bottom-color:#B3162B;box-shadow:0 1.5px 0 #B3162B} .ds-via{display:flex;gap:8px;margin-top:24px} .ds-via label{position:relative;cursor:pointer} .ds-via input{position:absolute;opacity:0;inset:0;margin:0} .ds-via span{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border-radius:2px;box-shadow:inset 0 0 0 1.5px #8B8E93;font-family:Archivo,system-ui,sans-serif;font-size:14px;font-weight:600;color:#45484D;transition:box-shadow .2s,color .2s,background-color .2s} .ds-via input:checked+span{box-shadow:inset 0 0 0 1.5px #1B1C1F;background:#1B1C1F;color:#fff} .ds-via input:focus-visible+span{outline:2px solid #B3162B;outline-offset:3px}"
+    },
+    {
+      "name": "Steel Nav",
+      "kind": "nav",
+      "refersTo": "nav",
+      "description": "Sticky lit-steel bar: lens symbol (carmine middle line) + lupa wordmark, mute links.",
+      "html": "<header class=\"ds-nav\"><span class=\"ds-brand\"><svg width=\"36\" height=\"36\" viewBox=\"0 0 48 48\"><circle cx=\"20\" cy=\"20\" r=\"14\" fill=\"none\" stroke=\"#F1F2EE\" stroke-width=\"4.5\"/><line x1=\"30.6\" y1=\"30.6\" x2=\"42.5\" y2=\"42.5\" stroke=\"#F1F2EE\" stroke-width=\"6\" stroke-linecap=\"round\"/><line x1=\"13.5\" y1=\"15\" x2=\"26.5\" y2=\"15\" stroke=\"#F1F2EE\" stroke-width=\"2.2\" stroke-linecap=\"round\"/><line x1=\"11.5\" y1=\"20.5\" x2=\"28.5\" y2=\"20.5\" stroke=\"#B3162B\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><line x1=\"13.5\" y1=\"26\" x2=\"22.5\" y2=\"26\" stroke=\"#F1F2EE\" stroke-width=\"2.2\" stroke-linecap=\"round\"/></svg><span class=\"ds-bt\"><span class=\"ds-bn\">lupa</span><span class=\"ds-bs\">Clipping</span></span></span><nav class=\"ds-links\"><a href=\"#\">Cobertura</a><a href=\"#\">Sobre</a><a href=\"#\">Contato</a></nav></header>",
+      "css": ".ds-nav{display:flex;align-items:center;gap:28px;height:72px;padding:0 28px;background:linear-gradient(#232428,#1A1B1E);border-bottom:1px solid #000;box-shadow:0 1px 0 rgba(255,255,255,.06) inset,0 8px 24px rgba(0,0,0,.35)} .ds-brand{display:flex;align-items:center;gap:12px;color:#F1F2EE} .ds-bt{display:flex;flex-direction:column;line-height:1} .ds-bn{font-family:'Bodoni Moda',Georgia,serif;font-size:30px;font-weight:600;letter-spacing:-.01em} .ds-bs{font-family:Archivo,system-ui,sans-serif;font-stretch:125%;font-weight:600;text-transform:uppercase;font-size:11px;letter-spacing:.3em;color:#A9ACB2;margin-top:9px} .ds-links{display:flex;gap:28px;margin-left:auto;font-family:Archivo,system-ui,sans-serif;font-size:14px} .ds-links a{color:#A9ACB2;text-decoration:none;padding:8px 0;transition:color .2s} .ds-links a:hover{color:#fff} .ds-links a:focus-visible{outline:2px solid #F1F2EE;outline-offset:3px}"
+    },
+    {
+      "name": "Paper Piles",
+      "kind": "custom",
+      "refersTo": "readout",
+      "description": "Monthly volume as stacks of paper edges; the selected pile is ruled in carmine.",
+      "html": "<div class=\"ds-vol\"><div class=\"ds-stacks\"><button class=\"ds-pile\" style=\"height:55%\" aria-label=\"Jan\"></button><button class=\"ds-pile ds-on\" style=\"height:95%\" aria-label=\"Abr\"></button><button class=\"ds-pile\" style=\"height:70%\" aria-label=\"Mai\"></button><button class=\"ds-pile\" style=\"height:40%\" aria-label=\"Dez\"></button></div></div>",
+      "css": ".ds-vol{background:#1B1C1F;padding:32px} .ds-stacks{display:grid;grid-template-columns:repeat(4,48px);gap:14px;align-items:end;height:200px;border-bottom:2px solid #3A3D42} .ds-pile{border:0;padding:0;cursor:pointer;border-radius:2px 2px 0 0;background:repeating-linear-gradient(0deg,#E6E8E3 0 3px,#9EA19C 3px 4px,#1B1C1F 4px 6px);filter:brightness(.72);box-shadow:0 -1px 0 #fff;transform-origin:bottom;transition:filter .3s,transform .9s cubic-bezier(.16,1,.3,1)} .ds-pile:hover,.ds-pile.ds-on{filter:none;transform:scaleY(1.02)} .ds-pile.ds-on{background:repeating-linear-gradient(0deg,#F1F2EE 0 3px,#B3162B 3px 4px,#1B1C1F 4px 6px)} .ds-pile:focus-visible{outline:2px solid #F1F2EE;outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Clipping Archive (Arquivo de Recortes)",
+    "overview": "The page is a press-clipping archive you walk into. Every surface is an archive object: a graphite steel wall of drawers swept by a magnifying lens, index cards (fichas) on ruled paper, a manila folder (pasta manila), paper piles (pilhas) that measure volume, filing-cabinet tabs, rubber stamps, a ficha form. Nothing on the page is a generic SaaS hero or feature grid; if a new section cannot be named as an object you would find in a clipping office, it does not belong yet.\n\nMaterial carries the mood. Dark brushed steel (graphite with top-lit bevels) holds the paper; paper is cool off-white with pale-blue rules; manila is the one warm plane. Typography is editorial: Bodoni Moda speaks the headlines like a magazine masthead, condensed uppercase Archivo files the labels like typed index tabs. The single carmine is the highlighter pen: it marks the mention found, the active item, and the one thing to do.\n\nMotion is physical and calm. Paper rises and settles on a long out-expo curve; drawers slide out; stamps hit with overshoot; the lens drifts on a slow sine. Everything has a still, fully legible reduced-motion state. The visual world comes from the user's own Claude Design model (\"Lupa Clipping, nova identidade\" + landing page); this built page is now the authority.",
+    "keyCharacteristics": [
+      "Graphite steel planes hold paper objects; paper is never floating on nothing.",
+      "One carmine (#B3162B) as mark, never as surface.",
+      "Bodoni Moda headlines, condensed uppercase Archivo labels, wide Archivo only for the \"Clipping\" sub-wordmark.",
+      "Hard, small corners (2px controls, 3px sheets, 6px folder tabs).",
+      "Physical depth: bevels, paper edges, long soft drop shadows.",
+      "Motion grammar: `cubic-bezier(.16,1,.3,1)` for paper and metal, overshoot `cubic-bezier(.2,1.6,.4,1)` for stamps."
+    ],
+    "rules": [
+      {
+        "name": "The Highlighter Rule",
+        "body": "Carmine is a mark, never a surface. It appears as lines (2px head rules, underlines, borders), small fills (stamps, dots, a 32px disc, the selected pile ruling, the primary button) and type, and nothing larger. If carmine would fill a section, card or panel, the design is wrong.",
+        "section": "colors"
+      },
+      {
+        "name": "The Found-Item Rule",
+        "body": "Inside any set of peers (steps, tabs, piles, FAQ items, drawers under the lens), only the active or found one turns carmine. Inactive peers stay graphite or mute. The lens symbol encodes this: three lines of text, only the middle one carmine.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Action Rule",
+        "body": "The carmine button is reserved for the single conversion path (open a proposal request / send the ficha). Every other button is the graphite outline secondary or a plain text control.",
+        "section": "colors"
+      },
+      {
+        "name": "The Masthead Rule",
+        "body": "Bodoni Moda is for headlines, figures, step numerals and the wordmark. It never sets body copy, buttons or labels.",
+        "section": "typography"
+      },
+      {
+        "name": "The Typed Tab Rule",
+        "body": "Every label is condensed uppercase Archivo with 0.09em tracking. Labels sit on objects (tags, footers, table heads, dt terms, stamps); they are not stacked above headings as section kickers.",
+        "section": "typography"
+      },
+      {
+        "name": "The Ledger Numerals Rule",
+        "body": "Counts, dates, pages, CM and R$ values use tabular lining numerals.",
+        "section": "typography"
+      },
+      {
+        "name": "The Thickness Rule",
+        "body": "Paper and folders show their thickness with a 2px solid bottom edge in their own darker tone, never a colored offset block.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Lit-From-Above Rule",
+        "body": "Every steel surface carries a top highlight and a downward gradient; flat grey steel is a defect.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** name every new section as an archive object (ficha, gaveta, pasta, pilha, aba, carimbo) before designing it.",
+      "**Do** keep carmine to lines, marks, stamps, the active peer and the single primary button (The Highlighter Rule).",
+      "**Do** give paper objects their 2px thickness edge, a long negatively spread shadow, and a carmine head rule when they are a ficha.",
+      "**Do** light steel from above: gradient plus 1px top highlight and bottom inset.",
+      "**Do** animate paper and metal on `cubic-bezier(.16,1,.3,1)` (0.5–1.2s) and stamps on `cubic-bezier(.2,1.6,.4,1)` (0.45–0.55s).",
+      "**Do** provide a still, fully legible state for every motion under `prefers-reduced-motion`, including a parked lens and grown piles.",
+      "**Do** use tabular lining numerals for counts, dates, CM and R$ values.",
+      "**Do** keep form fields as underlines on paper with labels above, never boxed inputs."
+    ],
+    "donts": [
+      "**Don't** fill a section, panel or card with carmine, or use it for a second color role such as a category or a hover tint on non-active peers.",
+      "**Don't** add a second accent hue; manila is a material plane, not an accent.",
+      "**Don't** set body copy, buttons or labels in Bodoni Moda, or headlines in Archivo.",
+      "**Don't** round corners beyond 3px on sheets and controls; 6px belongs to folder and tab silhouettes only.",
+      "**Don't** use flat untextured grey for steel or pure white for paper planes (white is reserved for the slide text panel and the form's status note).",
+      "**Don't** stack an uppercase label above a section headline as a kicker; labels live on objects.",
+      "**Don't** introduce a SaaS hero-plus-feature-card grid; every block is an archive object."
+    ]
+  }
+}
