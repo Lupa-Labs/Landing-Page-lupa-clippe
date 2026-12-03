@@ -435,11 +435,20 @@
       b.tabIndex = on ? 0 : -1;
     });
     slides.forEach((s, j) => { s.hidden = j !== step; });
+    syncSlideVideos();
     track.style.transform = 'translateX(' + (-100 * step) + '%)';
     keepInStrip(stepBtns[step]);
     if (focus) stepBtns[step].focus();
     restartProg();
   };
+  const syncSlideVideos = () => slides.forEach((s, j) => {
+    const v = $('video', s);
+    if (!v) return;
+    if (j === step && procVisible) {
+      if (v.preload === 'none') { v.preload = 'auto'; v.load(); }
+      if (!reduce.matches) v.play().catch(() => {});
+    } else v.pause();
+  });
   const restartProg = () => {
     prog.classList.remove('run'); void prog.offsetWidth;
     clearTimeout(stepTimer);
@@ -459,7 +468,7 @@
   });
   $('.proc-grid').addEventListener('focusin', () => { userPaused = true; restartProg(); });
   if ('IntersectionObserver' in window) {
-    new IntersectionObserver((es) => es.forEach((e) => { procVisible = e.isIntersecting; restartProg(); }), { threshold: 0.4 }).observe($('.proc-grid'));
+    new IntersectionObserver((es) => es.forEach((e) => { procVisible = e.isIntersecting; syncSlideVideos(); restartProg(); }), { threshold: 0.4 }).observe($('.proc-grid'));
   }
 
   /* ───────── mídias: abas ───────── */

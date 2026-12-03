@@ -1,20 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 236 128" width="472" height="256">
-  <title>Lupa Clipping</title>
-  <defs>
-    <linearGradient id="m" gradientUnits="userSpaceOnUse" x1="0" y1="4" x2="0" y2="94"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".45" stop-color="#E4E5E2"/><stop offset=".55" stop-color="#B9BCC0"/><stop offset="1" stop-color="#8B8E93"/></linearGradient>
-    <linearGradient id="r" gradientUnits="userSpaceOnUse" x1="112" y1="40" x2="140" y2="122"><stop offset="0" stop-color="#E23A44"/><stop offset=".5" stop-color="#B3162B"/><stop offset="1" stop-color="#7A0E1D"/></linearGradient>
-    <radialGradient id="g" gradientUnits="userSpaceOnUse" cx="126" cy="58" r="22"><stop offset="0" stop-color="#FFFFFF"/><stop offset=".55" stop-color="#F1F2EE"/><stop offset="1" stop-color="#B9CCE0"/></radialGradient>
-  </defs>
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="15">
-    <path stroke="url(#m)" d="M18 10V86"/>
-    <path stroke="url(#m)" d="M46 42V66a19 19 0 0 0 38 0M84 42V86"/>
-    <circle fill="url(#g)" stroke="none" cx="131" cy="64" r="15"/>
-    <path stroke="#55585E" stroke-width="2.8" d="M123 57h15M123 71h10"/>
-    <path stroke="#B3162B" stroke-width="3.4" d="M120 64h22"/>
-    <circle stroke="url(#r)" cx="131" cy="64" r="21"/>
-    <path stroke="url(#r)" stroke-width="17" d="M116 80L103 110"/>
-    <circle stroke="url(#m)" cx="188" cy="64" r="21"/>
-    <path stroke="url(#m)" d="M209 43V86"/>
-  </g>
-  <text x="113" y="121" text-anchor="start" fill="#B3162B" font-family="Archivo, Arial, sans-serif" font-weight="700" font-size="16" letter-spacing=".3">digital clipping</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="46 136 348 170" width="696" height="340">
+  <title>Lupa Digital</title>
+  <g fill="#4B4D4A"><path d="M49 174L77 202V240L49 268Z"/><path d="M79 141L160 221L79 301V261L119 221L79 181Z"/></g>
+  <g fill="none" stroke="#4B4D4A" stroke-width="6.6" stroke-miterlimit="10"><path d="M186.2 164V190.3H204.5"/><path d="M217.2 164V180.5A9.8 9.8 0 0 0 236.8 180.5V164"/><path d="M256.2 193.5V167.2H266A7.1 7.1 0 0 1 266 181.4H256.2"/><path d="M226.2 209V239.5"/><path d="M263.2 216.3A11 11.9 0 1 0 266 228H256"/><path d="M284.2 209V239.5"/><path d="M298 212.2H322M310 212.2V239.5"/><path d="M372.2 209V236.3H390.5"/><path d="M186.2 239.5V212.2H196A12.05 12.05 0 0 1 196 236.3H183"/></g>
+  <g fill="none" stroke="#4B4D4A" stroke-width="6.6" stroke-miterlimit="2"><path d="M287.4 193.5L299.5 166L311.6 193.5M291.6 185.2H307.4"/><path d="M330.4 239.5L342.5 212L354.6 239.5M334.6 231.2H350.4"/></g>
 </svg>

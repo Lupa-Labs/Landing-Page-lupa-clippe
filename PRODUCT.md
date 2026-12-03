@@ -41,8 +41,8 @@ Thirty years of human-reviewed clipping. Every clip is checked by a person (outl
 
 ## Brand Commitments
 
-- Name written "lupa" in lowercase in the wordmark, "Clipping" as a wide spaced label (heritage of the old logo).
-- Symbol: a magnifying glass with three lines of text inside; the middle line is carmine = the mention found.
+- New identity (supplied 2026-11-26): "LUPA DIGITAL" lockup with a two-arrow symbol; brand colours Lupa Yellow #F9DA63 and Lupa Grey #4B4D4A. Supersedes the old lowercase "lupa" wordmark, the magnifier symbol and the carmine accent.
+- Copy still names the company "Lupa Digital Clipping"; the lockup reads "Lupa Digital".
 - The user's Claude Design model ("Lupa Clipping, nova identidade" + "Landing page") is the approved visual authority for this site.
 - Voice: Brazilian Portuguese, precise, calm, archival ("ficha", "recorte", "gaveta", "arquivado"), no hype.
 
